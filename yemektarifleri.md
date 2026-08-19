@@ -219,3 +219,37 @@
 > 🔥 **Önemli Not:** Bu sosla hazırladığınız tavukları fırına vererek de harika bir mangal lezzeti elde edebilirsiniz!
 
 ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+
+# 🛑 TARİF 6: Mantı Sosu (Kırmızı Sos) 🧈
+
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+
+### 🛒 Malzemeler
+
+- **—** Tereyağı _(eritmek için)_
+    
+- **1 yemek kaşığı** Domates salçası
+    
+- **1 çay kaşığı** Toz biber
+    
+- **Biraz** Pul biber
+    
+- **½ çay bardağı** Su
+    
+
+### 👩‍🍳 Yapılışı
+
+1. 🧈 Tereyağını bir tavada eritin.
+    
+2. 🥄 İçine domates salçasını ekleyip kokusu çıkana kadar kavurun.
+    
+3. 🌶️ Toz biber ve pul biberi ilave edin, 10–15 saniye daha çevirin.
+    
+4. 💧 Yarım çay bardağı suyu ekleyin, bir taşım kaynamasını sağlayın.
+    
+5. 🍜 Sosu haşlanmış mantının üstüne gezdirin.
+    
+6. 🥛 Yanına yoğurt ekleyerek servis edin; afiyet olsun!
+    
+
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
